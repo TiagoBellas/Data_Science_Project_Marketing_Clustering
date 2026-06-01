@@ -1,0 +1,6 @@
+cluster,n_customers,pct_customers,age_first_transaction,kids_home,teens_home,distinct_stores_visited,number_complaints,typical_hour,lifetime_total_distinct_products,promo_pct,total_spend,spend_per_distinct_product
+0,3722,21.9,43.0,0.0,1.0,3.0,1.0,14.0,219.0,69.62,20365.5,93.05
+1,944,5.6,56.0,3.0,1.0,2.0,3.0,14.0,115.0,50.02,21573.5,187.38
+2,7058,41.6,39.0,2.0,2.0,2.0,1.0,13.0,207.0,37.42,65106.0,312.58
+3,2190,12.9,41.0,0.0,0.0,1.0,0.0,18.0,71.0,30.31,33651.0,474.52
+4,3064,18.0,42.0,1.0,1.0,1.0,1.0,14.0,100.0,29.92,32911.5,333.77

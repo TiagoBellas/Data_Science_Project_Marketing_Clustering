@@ -1,0 +1,11 @@
+Saved:
+- outputs/clustered_customers.csv
+- outputs/cluster_profile.csv
+- outputs/model_metrics.csv
+- models/kmeans_customer_segmentation.joblib
+
+Metrics:
+silhouette: 0.1729
+davies_bouldin: 1.9382
+calinski_harabasz: 2033.7033
+inertia: 286930.1997
