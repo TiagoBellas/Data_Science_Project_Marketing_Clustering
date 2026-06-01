@@ -74,9 +74,3 @@ O script gera:
 A preparação dos dados inclui extração do nível de educação a partir do nome, cálculo da idade na primeira transação, clipping da variável de promoção para o intervalo `[0, 1]`, conversão para percentagem, correção da hora `24` para `0`, cálculo do gasto total, cálculo do gasto por produto distinto, transformação `log1p` dos gastos, imputação por mediana e standardização.
 
 O modelo primário utiliza K-Means com cinco clusters para maximizar interpretabilidade e acionabilidade. Embora `k=4` apresente a melhor silhouette no teste exploratório, `k=5` mantém uma silhouette próxima e oferece granularidade adicional para campanhas de marketing.
-
-## Autores
-
-- João Galamba - 20250131
-- Tamara Arakelyan - 20250290
-- Thiago Bellas - 20231131
